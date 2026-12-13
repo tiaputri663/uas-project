@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LittleNest | Toko Perlengkapan Bayi</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">♡</span> LittleNest</a>
+<nav><a class="active" href="index.html">Beranda</a><a href="#produk">Produk</a><a href="#tentang">Tentang</a><a href="keranjang.html">Keranjang <span id="cart-count" class="count">0</span></a><a href="riwayat.html">Riwayat</a></nav></header>
+<main>
+<section class="hero"><div class="hero-copy"><p class="eyebrow">Kebutuhan si kecil, lebih mudah</p><h1>Temukan perlengkapan terbaik untuk buah hati.</h1><p>Belanja kebutuhan bayi dengan nyaman. Pilih produk favorit, masukkan ke keranjang, lalu pesan dengan mudah.</p><a class="button button-primary" href="#produk">Belanja Sekarang</a></div>
+<div class="hero-art"><img src="assets/hero-baby.jpg" alt="Bayi tersenyum bersama boneka teddy bear"></div></section>
+<section class="section categories-section"><div class="section-heading"><div><p class="eyebrow">Temukan kebutuhan si kecil</p><h2>Kategori Favorit</h2></div></div>
+<div class="category-grid">
+<button class="category-card" data-category="Pakaian"><img src="assets/setelan-bayi.jpg" alt="Pakaian bayi"><strong>Pakaian Bayi</strong></button>
+<button class="category-card" data-category="Perlengkapan"><img src="assets/botol-susu.jpg" alt="Perlengkapan bayi"><strong>Perlengkapan</strong></button>
+<button class="category-card" data-category="Perawatan"><img src="assets/popok-bayi.jpg" alt="Perawatan bayi"><strong>Perawatan</strong></button>
+<button class="category-card" data-category="Makanan"><img src="assets/biskuit.jpg" alt="Makanan bayi"><strong>Makanan Bayi</strong></button>
+</div></section>
+<section class="section" id="produk"><div class="section-heading"><div><p class="eyebrow">Pilihan untuk keluarga</p><h2>Katalog Produk</h2></div><p class="muted">Produk pilihan untuk menemani tumbuh kembang si kecil.</p></div>
+<div class="toolbar"><input id="search-input" type="search" placeholder="Cari nama produk..." aria-label="Cari produk"><select id="category-filter"><option value="Semua">Semua kategori</option><option>Pakaian</option><option>Perlengkapan</option><option>Perawatan</option><option>Makanan</option></select></div>
+<p id="result-info" class="muted small"></p><div id="product-list" class="product-grid"></div></section>
+<section class="section about-section" id="tentang"><div class="about-copy"><p class="eyebrow">Mengenal kami lebih dekat</p><h2>Tentang LittleNest</h2><p>LittleNest adalah toko perlengkapan bayi yang hadir untuk membantu orang tua menemukan berbagai kebutuhan si kecil dalam satu tempat. Kami menyediakan pilihan produk mulai dari pakaian, perlengkapan harian, perawatan, hingga makanan bayi.</p><p>Kami ingin membuat pengalaman berbelanja menjadi lebih mudah, nyaman, dan praktis. Melalui katalog produk, fitur pencarian, keranjang belanja, checkout, serta riwayat pesanan, pelanggan dapat memilih dan mengelola pesanan dengan sederhana.</p><p class="about-motto">LittleNest — menemani setiap langkah kecil tumbuh kembang buah hati.</p></div><div class="about-art"><img src="assets/hero-baby.jpg" alt="Ilustrasi suasana hangat perlengkapan bayi"></div></section>
+<section class="section feature-section"><p class="eyebrow">Belanja lebih praktis</p><h2>5 Fitur Utama LittleNest</h2><div class="feature-grid">
+<article><span>01</span><h3>Katalog Produk</h3><p>Melihat pilihan perlengkapan bayi beserta foto dan harga.</p></article>
+<article><span>02</span><h3>Pencarian & Kategori</h3><p>Mencari produk dan menyaring berdasarkan kategori.</p></article>
+<article><span>03</span><h3>Keranjang Belanja</h3><p>Menambah, mengurangi, dan menghapus produk.</p></article>
+<article><span>04</span><h3>Checkout</h3><p>Mengisi data pemesan, alamat, dan metode pembayaran dengan validasi.</p></article>
+<article><span>05</span><h3>Riwayat Pesanan</h3><p>Melihat daftar pesanan yang pernah dibuat pada perangkat ini.</p></article>
+</div></section>
+</main><footer><strong>LittleNest</strong><span>Teman belanja kebutuhan si kecil.</span><small>© 2026 LittleNest — Project UAS Pemrograman Web 1</small></footer>
+<script src="app.js"></script></body></html>

@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Checkout | LittleNest</title><link rel="stylesheet" href="style.css"></head><body>
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">♡</span> LittleNest</a><nav><a href="index.html">Beranda</a><a href="index.html#tentang">Tentang</a><a href="keranjang.html">Keranjang <span id="cart-count" class="count">0</span></a><a href="riwayat.html">Riwayat</a></nav></header>
+<main class="section page-section checkout-layout"><div><p class="eyebrow">Satu langkah lagi</p><h1>Form Pemesanan</h1><p class="muted">Isi data berikut dengan benar untuk menyelesaikan pesanan.</p>
+<form id="checkout-form" class="checkout-form" novalidate><label for="customer-name">Nama lengkap</label><input id="customer-name" type="text" placeholder="Nama kamu" required>
+<label for="customer-phone">Nomor telepon</label><input id="customer-phone" type="tel" placeholder="08xxxxxxxxxx" required>
+<label for="customer-address">Alamat pengiriman</label><textarea id="customer-address" rows="4" placeholder="Jalan, nomor rumah, kecamatan, kota" required></textarea>
+<label for="payment-method">Metode pembayaran</label><select id="payment-method" required><option value="">Pilih metode pembayaran</option><option>Transfer Bank</option><option>COD (Bayar di Tempat)</option><option>E-Wallet</option></select>
+<p id="form-message" class="form-message" role="alert"></p><button class="button button-primary" type="submit">Buat Pesanan</button></form></div>
+<aside class="order-card"><h2>Ringkasan Pesanan</h2><div id="checkout-summary"></div><div class="summary-total"><span>Total</span><strong id="checkout-total">Rp0</strong></div></aside></main>
+<footer><strong>LittleNest</strong><span>Terima kasih sudah berbelanja.</span><small>© 2026 LittleNest</small></footer><script src="app.js"></script></body></html>
